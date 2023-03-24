@@ -1,3 +1,4 @@
 > Welcome to the Wiki wiki!
 
-[[Git guide]]
+- [[GitHub contribution guide]]
+- [[Git troubleshooting]]
